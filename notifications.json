@@ -1,3 +1,11 @@
 {
-  "items": []
+  "items": [
+    {
+      "id": "teste-notificacao-2026-12-15",
+      "title": "Teste de notificação",
+      "message": "Este é um comunicado de teste do Carga Exata. Se você está vendo esta mensagem, o sistema de comunicados está funcionando corretamente!",
+      "active": true,
+      "startsAt": "2026-12-15T00:00:00-03:00"
+    }
+  ]
 }
